@@ -1,14 +1,13 @@
-<img src="./sea.webp" width="100%" alt="Ifyouneedme_: plugins, bots, Minecraft. A hazy blue sea under an open sky, framed by clouds." />
-
-<div align="center">
+<img src="./sea.webp" width="100%" alt="Ifyouneedme_: plugins, bots and all things Minecraft. A painted blue sky with clouds over a moving sea." />
 
 <br/>
 
-I'm <b>Vedkoch</b>. I make plugins, bots and all kinds of Minecraft things.<br/>
-Verified freelance developer on <b>Owners United</b>.
+### Hey, I'm Vedkoch.
+
+I make Minecraft plugins, bots and pretty much anything else your server can dream up.
+
+I'm a **verified freelance developer on Owners United**. If you've got an idea and need someone to build it, well, the name says it: *if you need me*.
 
 <br/>
 
-<a href="https://ifyouneedme-portfolio.vercel.app">Portfolio</a>
-
-</div>
+[See my work →](https://ifyouneedme-portfolio.vercel.app)
